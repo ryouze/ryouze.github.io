@@ -11,7 +11,7 @@ on:
 
 env:
   TZ: Europe/Warsaw
-  HUGO_VERSION: 0.167.0
+  HUGO_VERSION: 0.171.1
 
 jobs:
   build:
