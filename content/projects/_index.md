@@ -27,13 +27,13 @@ Due to legal and privacy restrictions involving GDPR-protected data, most source
 
 ## Personal Projects
 
-| Name                                                       | Stack                             | Type    | Description                                                                                         |
-| ---------------------------------------------------------- | --------------------------------- | ------- | --------------------------------------------------------------------------------------------------- |
-| [`vroom`](https://github.com/ryouze/vroom)                 | C++20, SFML3, ImGui               | Game    | 2D racing game with arcade drift physics, procedurally generated tracks, and waypoint-based AI.     |
-| [`yt`](https://github.com/ryouze/yt)                       | Python, Streamlit, SQLite, Docker | Web app | YouTube subscription manager.                                                                       |
-| [`header-warden`](https://github.com/ryouze/header-warden) | C++17                             | CLI     | CLI tool that identifies and reports missing standard library headers in C++ code.                  |
-| [`aegyo`](https://github.com/ryouze/aegyo)                 | C++17, SFML3                      | Desktop | GUI app for learning Korean Hangul.                                                                 |
-| [`ungpt`](https://github.com/ryouze/ungpt)                 | C++20, SFML3                      | Desktop | GUI app that converts ChatGPT's smart punctuation and symbols to plain ASCII.                       |
-| [`yt-table`](https://github.com/ryouze/yt-table)           | C++17                             | CLI     | CLI for managing YouTube subscriptions. See the newer [`yt`](https://github.com/ryouze/yt) instead. |
-| [`asset-packer`](https://github.com/ryouze/asset-packer)   | C17                               | CLI     | CLI tool for embedding assets (e.g., images, sounds, fonts) into C++ headers.                       |
-| [`applefetch`](https://github.com/ryouze/applefetch)       | C++17                             | CLI     | CLI system information tool inspired by neofetch.                                                   |
+| Name                                                       | Stack                                     | Type    | Description                                                                                         |
+| ---------------------------------------------------------- | ----------------------------------------- | ------- | --------------------------------------------------------------------------------------------------- |
+| [`yt`](https://github.com/ryouze/yt)                       | Python, Streamlit, Ollama, SQLite, Docker | Web app | YouTube subscription manager with AI-based video summarization.                                                                       |
+| [`vroom`](https://github.com/ryouze/vroom)                 | C++20, SFML3, ImGui                       | Game    | 2D racing game with arcade drift physics, procedurally generated tracks, and waypoint-based AI.     |
+| [`header-warden`](https://github.com/ryouze/header-warden) | C++17                                     | CLI     | CLI tool that identifies and reports missing standard library headers in C++ code.                  |
+| [`aegyo`](https://github.com/ryouze/aegyo)                 | C++17, SFML3                              | Desktop | GUI app for learning Korean Hangul.                                                                 |
+| [`ungpt`](https://github.com/ryouze/ungpt)                 | C++20, SFML3                              | Desktop | GUI app that converts ChatGPT's smart punctuation and symbols to plain ASCII.                       |
+| [`yt-table`](https://github.com/ryouze/yt-table)           | C++17                                     | CLI     | CLI for managing YouTube subscriptions. See the newer [`yt`](https://github.com/ryouze/yt) instead. |
+| [`asset-packer`](https://github.com/ryouze/asset-packer)   | C17                                       | CLI     | CLI tool for embedding assets (e.g., images, sounds, fonts) into C++ headers.                       |
+| [`applefetch`](https://github.com/ryouze/applefetch)       | C++17                                     | CLI     | CLI system information tool inspired by neofetch.                                                   |
