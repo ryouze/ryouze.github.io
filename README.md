@@ -6,28 +6,28 @@ A personal website built using [Hugo](https://gohugo.io/), available at [ryouze.
 
 ## Build
 
-1. **Clone the repository**:
+1. Clone the repository:
 
    ```sh
    git clone --recurse-submodules https://github.com/ryouze/ryouze.github.io
    ```
 
-2. **Change into the project directory**:
+2. Change into the project directory:
 
    ```sh
    cd ryouze.github.io
    ```
 
-3. **Build the project**:
+3. Build the website:
 
    ```sh
    hugo --gc --minify
    ```
 
-   - `--gc` = clean unused cache files (e.g., resized images).
-   - `--minify` = compress HTML/CSS/JS.
+   - `--gc`: Remove unused cache files (e.g., resized images).
+   - `--minify`: Minify HTML, CSS, and JavaScript files.
 
-After successful build, the generated static files are written to the `public` directory.
+After a successful build, the generated static files are saved in the `public` directory.
 
 ## Development
 
@@ -38,9 +38,9 @@ hugo new content posts/title.md
 ```
 
 > [!NOTE]
-> Hugo creates new content as drafts. Set `draft = false` before publishing so CI includes the page.
+> Hugo creates new content as drafts. Set `draft = false` before publishing to ensure the page is included in the CI build.
 
-To start the Hugo server locally and view changes in real time:
+To start the local Hugo server and preview changes in real time:
 
 ```sh
 hugo server --buildDrafts
